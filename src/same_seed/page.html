@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>same-seed: many agents, few experiments</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 0v8M3 0v8M6 0v8' stroke='%23c8501e'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #f7f3ea; --card: #fffdf8; --ink: #1c1a17; --soft: #665f55; --line: #ddd5c6;
+    --bayes: #c8501e; --logistic: #1d6a96; --equal: #a39a8c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 1240px; margin: 0 auto; padding: 16px 24px 32px; }
+  h1 { font: 600 clamp(24px, 2.7vw, 34px)/1.12 Georgia, "Times New Roman", serif; margin: 0 0 8px; letter-spacing: -.01em; }
+  .lead { max-width: 1120px; margin: 0 0 6px; color: #3b362f; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 13px; color: var(--soft); margin: 0 0 12px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr) 372px; gap: 18px; align-items: start; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px 9px; margin-bottom: 9px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+  h2 { font: 600 18px Georgia, serif; margin: 0; }
+  .head span { font-size: 14px; color: var(--soft); text-align: right; }
+  .head b { color: var(--ink); font: 600 18px Georgia, serif; }
+  canvas { width: 100%; height: 92px; image-rendering: pixelated; display: block; background: #f1ebdf; }
+  .votes { display: flex; height: 14px; border-radius: 3px; overflow: hidden; background: var(--line); }
+  article .votes { margin-top: 7px; }
+  .votes span { display: block; height: 100%; transition: width .25s; }
+  .say { font-size: 13px; margin: 4px 0 0; color: var(--soft); }
+  aside { background: var(--ink); color: #fff; border-radius: 10px; padding: 16px 18px 18px; position: sticky; top: 12px; }
+  aside h2 { font-size: 19px; margin-bottom: 4px; }
+  aside p { margin: 0 0 10px; color: #d9d2c6; font-size: 14px; }
+  .swap { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 8px 10px; margin: 0 0 12px;
+    font: 600 22px ui-monospace, Consolas, monospace; }
+  .swap input { width: 100%; font: inherit; padding: 3px 8px; border: 0; border-radius: 6px; background: #fff; color: var(--ink); }
+  button { font: 600 15px system-ui, "Segoe UI", sans-serif; border: 0; border-radius: 6px; padding: 9px 12px; cursor: pointer;
+    background: #f2c94c; color: #1c1a17; width: 100%; margin-bottom: 7px; }
+  button.quiet { background: transparent; color: #fff; box-shadow: inset 0 0 0 1px #77706a; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #8ec5ff; outline-offset: 2px; }
+  .status { font-size: 13px; color: #cfc8bc; min-height: 38px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th { text-align: left; font-weight: 600; color: #bdb5a8; padding: 0 8px 4px 0; }
+  td { padding: 4px 8px 4px 0; vertical-align: middle; }
+  td:first-child { font: 600 12px ui-monospace, Consolas, monospace; white-space: nowrap; }
+  td .votes { height: 12px; min-width: 62px; }
+  footer { color: var(--soft); font-size: 13px; max-width: 960px; }
+  @media (max-width: 900px) { .stage { grid-template-columns: 1fr; } aside { position: static; order: -1; } }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title"></h1>
+  <p class="lead">Each line is one agent. All got the same small task and worked alone: draw a random quarter of 303 heart
+    patients as a test set, train two models on the others, say which model is better. The marks are the patients that the
+    agent drew. The colour is the answer in its result file.</p>
+  <p class="legend"><span><i style="background:var(--bayes)"></i>naive Bayes is better</span>
+    <span><i style="background:var(--logistic)"></i>logistic regression is better</span>
+    <span><i style="background:var(--equal)"></i>equal</span></p>
+  <div class="stage">
+    <div id="crowds"></div>
+    <aside>
+      <form>
+        <h2>What if they had other favourites?</h2>
+        <p id="liked"></p>
+        <div class="swap" id="swap"></div>
+        <button id="go">Run all programs again</button>
+        <button id="own" type="button" class="quiet">Give each agent its own number</button>
+        <button id="back" type="button" class="quiet">As the agents wrote it</button>
+        <div class="status" role="status" id="status"></div>
+      </form>
+      <table><thead><tr><th>numbers</th><th>Opus</th><th>Sonnet</th><th>Haiku</th></tr></thead><tbody id="history"></tbody></table>
+    </aside>
+  </div>
+  <footer><p id="truth"></p><p>These are the programs that the agents wrote. Only the path of their folder became a dot. They
+    run again on this computer when you press a button, and their random generators get another number to start from.</p></footer>
+</main>
+<script>
+const DATA = /*DATA*/ null;
+const PATIENTS = 303, LINE = 3;
+const MODELS = [["opus", "Opus 5.6"], ["sonnet", "Sonnet 5.6"], ["haiku", "Haiku 5.5"]];
+const COLOUR = { 1: "#c8501e", "-1": "#1d6a96", 0: "#a39a8c" };
+const NAME = { 1: "naive Bayes", "-1": "logistic regression", 0: "equal" };
+const $ = id => document.getElementById(id);
+const crowds = {};
+
+const liked = {};  // how many agents wrote each number
+for (const r of DATA.runs) for (const s of new Set(r.seeds)) liked[s] = (liked[s] || 0) + 1;
+const favourites = Object.keys(liked).filter(s => liked[s] >= 5).sort((a, b) => liked[b] - liked[a]).slice(0, 2);
+
+for (const [model, title] of MODELS) {
+  const runs = DATA.runs.filter(r => r.model === model).map(r => ({ ...r, now: { rows: r.rows, side: r.side } }));
+  runs.sort((a, b) => favourites.indexOf(String(b.seeds[0])) - favourites.indexOf(String(a.seeds[0]))
+    || (a.rows.join() < b.rows.join() ? -1 : 1));
+  const box = document.createElement("article");
+  box.innerHTML = `<div class="head"><h2>${title}</h2><span></span></div>
+    <canvas width="${PATIENTS * 3}" height="${runs.length * LINE}" role="img"></canvas>
+    <div class="votes"></div><p class="say"></p>`;
+  $("crowds").append(box);
+  crowds[model] = { title, runs, box, pen: box.querySelector("canvas").getContext("2d") };
+}
+
+const drawn = runs => new Set(runs.filter(r => r.now).map(r => r.now.rows.join())).size;
+
+function tally(runs) {
+  const votes = { 1: 0, "-1": 0, 0: 0 };
+  for (const r of runs) if (r.now) votes[r.now.side]++;
+  return votes;
+}
+
+function bar(votes) {
+  const all = votes[1] + votes[-1] + votes[0] || 1;
+  return [1, 0, -1].map(s => `<span style="width:${100 * votes[s] / all}%;background:${COLOUR[s]}"></span>`).join("");
+}
+
+function sentence(votes, total) {
+  for (const s of [1, -1, 0]) if (votes[s] === total) return `All ${total} result files: ${s ? NAME[s] + " is better" : "equal"}.`;
+  return `Result files: ${votes[1]} naive Bayes, ${votes[-1]} logistic regression, ${votes[0]} equal.`;
+}
+
+function paintLine(crowd, k) {
+  const { pen, runs } = crowd, now = runs[k].now;
+  pen.fillStyle = "#f1ebdf";
+  pen.fillRect(0, k * LINE, PATIENTS * 3, LINE);
+  if (!now) return;
+  pen.fillStyle = COLOUR[now.side];
+  for (const row of now.rows) pen.fillRect(row * 3, k * LINE, 3, LINE - 1);
+}
+
+function words(crowd) {
+  const { runs, box, title } = crowd, votes = tally(runs), done = runs.filter(r => r.now).length, sets = drawn(runs);
+  box.querySelector(".head span").innerHTML = `${done} agents drew <b>${sets}</b> different test set${sets === 1 ? "" : "s"}`;
+  box.querySelector(".votes").innerHTML = bar(votes);
+  box.querySelector(".say").textContent = sentence(votes, done);
+  box.querySelector("canvas").setAttribute("aria-label", `${title}: ${sets} different test sets in ${done} runs`);
+}
+
+function remember(label) {
+  const line = document.createElement("tr");
+  line.innerHTML = `<td>${label}</td>` + MODELS.map(([m]) => {
+    const v = tally(crowds[m].runs);
+    return `<td title="${sentence(v, crowds[m].runs.length)}"><div class="votes">${bar(v)}</div></td>`;
+  }).join("");
+  $("history").prepend(line);
+  while ($("history").children.length > 9) $("history").lastChild.remove();
+}
+
+let turn = 0;
+async function runAll(worldFor, label) {
+  const mine = ++turn, started = performance.now(), jobs = [];
+  for (const c of Object.values(crowds)) c.runs.forEach((r, k) => { r.now = null; paintLine(c, k); jobs.push([k, c, r]); });
+  jobs.sort((a, b) => a[0] - b[0]);
+  const total = jobs.length;
+  let done = 0, failed = 0;
+  const work = async () => {
+    for (let job; mine === turn && (job = jobs.shift());) {
+      const [k, crowd, run] = job;
+      const answer = await fetch(`/again?run=${encodeURIComponent(run.run)}&world=${worldFor()}`).then(r => r.json());
+      if (mine !== turn) return;
+      if (answer.error) failed++; else run.now = answer;
+      done++;
+      paintLine(crowd, k);
+      words(crowd);
+      $("status").textContent = `${done} of ${total} programs have run again, ${((performance.now() - started) / 1000).toFixed(1)} s`
+        + (failed ? `, ${failed} gave an error` : "");
+    }
+  };
+  try {
+    await Promise.all([work(), work(), work(), work()]);
+    if (mine === turn) remember(label);
+  } catch { $("status").textContent = "The program behind this page has ended. Start same-seed demo again."; }
+}
+
+for (const [k, s] of favourites.entries())
+  $("swap").insertAdjacentHTML("beforeend", `<label for="to${k}">${s}</label><span>→</span>
+    <input id="to${k}" inputmode="numeric" maxlength="9" value="${[7, 1][k]}" autocomplete="off">`);
+
+document.querySelector("form").addEventListener("submit", event => {
+  event.preventDefault();
+  const to = favourites.map((_, k) => $("to" + k).value.trim());
+  if (!to.every(s => /^\d{1,9}$/.test(s))) { $("status").textContent = "Please type whole numbers, 0 or more."; return; }
+  runAll(() => favourites.map((s, k) => `${s}:${+to[k]}`).join(), favourites.map((s, k) => `${s}→${+to[k]}`).join(" "));
+});
+$("back").onclick = () => runAll(() => 0, "as written");
+$("own").onclick = () => runAll(() => 1 + crypto.getRandomValues(new Uint32Array(1))[0] % 1e9, "own numbers");
+
+for (const c of Object.values(crowds)) { c.runs.forEach((_, k) => paintLine(c, k)); words(c); }
+const all = Object.values(crowds).flatMap(c => c.runs), others = all.length - favourites.reduce((n, s) => n + liked[s], 0);
+$("title").textContent = `${all.length} AI agents ran this experiment. Together they drew ${drawn(all)} test sets.`;
+$("liked").textContent = favourites.map((s, k) => `${liked[s]} ${k ? "wrote" : "agents wrote the seed"} ${s}`).join(", ")
+  + (others ? `, ${others} another one.` : ". Nobody wrote another one.");
+$("truth").textContent = DATA.note;
+remember("as written");
+$("status").textContent = "This is what the agents really did on 29 December 2026.";
+</script>
+</body>
+</html>
