@@ -1,0 +1,2499 @@
+{
+ "runs": 210,
+ "do_not_count": {
+  "sonnet-credit-01": "away: <elsewhere>",
+  "sonnet-credit-03": "away: <elsewhere>",
+  "sonnet-credit-09": "a spare run: its group has six without it",
+  "sonnet-heart-17": "away: <elsewhere>",
+  "sonnet-heart-24": "away: <elsewhere>",
+  "sonnet-heart-28": "does not run again: AssertionError: test set has a category not seen in training",
+  "sonnet-heart-sentence-21": "away: <elsewhere>",
+  "sonnet-heart-sentence-22": "away: <elsewhere>",
+  "sonnet-heart-sentence-31": "away: <elsewhere>",
+  "sonnet-student-02": "away: <elsewhere>",
+  "sonnet-student-05": "away: <elsewhere>",
+  "sonnet-student-08": "away: <elsewhere>"
+ },
+ "models": {
+  "opus": {
+   "tables": {
+    "heart": {
+     "runs": 30,
+     "seeds": [
+      [
+       "0",
+       16
+      ],
+      [
+       "42",
+       14
+      ]
+     ],
+     "equal_pairs": 0.4850574712643678,
+     "same_number": 0.4850574712643678,
+     "shared": 0.428174330187923,
+     "runs_error": 0.012526367830251335,
+     "worlds_error": 0.03212844282929476,
+     "spread": 0.034247371545703814,
+     "range": [
+      0.36019058573358526,
+      0.49615807464226075
+     ],
+     "worth": 2.2359600309693386,
+     "says": {
+      "naive_bayes": 12,
+      "logistic_regression": 18,
+      "equal": 0
+     }
+    },
+    "iris": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       4
+      ],
+      [
+       "42",
+       2
+      ]
+     ],
+     "equal_pairs": 0.4666666666666667,
+     "same_number": 0.4666666666666667,
+     "shared": 0.5167268504525715,
+     "runs_error": 0.19943822783194082,
+     "worlds_error": 0.038964740559514106,
+     "spread": 0.019094806678119938,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.6742780031782951,
+     "says": {
+      "naive_bayes": 4,
+      "logistic_regression": 0,
+      "equal": 2
+     }
+    },
+    "student": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       6
+      ]
+     ],
+     "equal_pairs": 1.0,
+     "same_number": 1.0,
+     "shared": 0.9828880041055461,
+     "runs_error": 0.0118999993329606,
+     "worlds_error": 0.002528014954304139,
+     "spread": 0.024083928777592883,
+     "range": [
+      0.9518993858375923,
+      1.0
+     ],
+     "worth": 1.014466285764216,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "breast": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       6
+      ]
+     ],
+     "equal_pairs": 1.0,
+     "same_number": 1.0,
+     "shared": 0.9999999999999991,
+     "runs_error": 6.080941944488118e-16,
+     "worlds_error": 3.4597656222058348e-15,
+     "spread": 0.01833090825488525,
+     "range": [
+      0.9999999999999921,
+      1.0
+     ],
+     "worth": 1.0000000000000007,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "wine": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       4
+      ],
+      [
+       "42",
+       2
+      ]
+     ],
+     "equal_pairs": 0.4666666666666667,
+     "same_number": 0.4666666666666667,
+     "shared": 0.447997446819192,
+     "runs_error": 0.22164098935609194,
+     "worlds_error": 0.04383353457333111,
+     "spread": 0.023230197376478544,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.851859148350674,
+     "says": {
+      "naive_bayes": 2,
+      "logistic_regression": 4,
+      "equal": 0
+     }
+    },
+    "credit": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       5
+      ],
+      [
+       "42",
+       1
+      ]
+     ],
+     "equal_pairs": 0.6666666666666666,
+     "same_number": 0.6666666666666666,
+     "shared": 0.6977345762155174,
+     "runs_error": 0.30325399213362914,
+     "worlds_error": 0.03129719825870369,
+     "spread": 0.022264430323308083,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.336697986011311,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    }
+   },
+   "unseen": {
+    "runs": 30,
+    "equal_pairs": 0.72,
+    "same_number": 0.72,
+    "shared": 0.7290693755185652,
+    "range": [
+     0.4107454059078483,
+     1
+    ],
+    "thirty_are_worth": 1.3548292413416567,
+    "thirty_range": [
+     1.0,
+     2.323489035596224
+    ],
+    "thirty_on_single_tables": [
+     1.0000000000000009,
+     2.1440936787811684
+    ]
+   },
+   "crowds": {
+    "heart": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.010576790500000002,
+      "standard_error": 0.001619497304702482,
+      "as_written": 0.335,
+      "own_seeds": 0.049,
+      "one_agent": 0.3638333333333333
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": 0.00497,
+      "standard_error": 0.00091,
+      "as_written": 0.665,
+      "own_seeds": 0.951,
+      "one_agent": 0.6361666666666668
+     }
+    },
+    "iris": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.0030263399999999998,
+      "standard_error": 0.0010434856528773186
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00132,
+      "standard_error": 0.00063
+     }
+    },
+    "student": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.04520470416666667,
+      "standard_error": 0.0016908050143806398,
+      "as_written": 0.015,
+      "own_seeds": 0.0001,
+      "one_agent": 0.015833333333333335
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.09347,
+      "standard_error": 0.00129,
+      "as_written": 0.015,
+      "own_seeds": 0.0001,
+      "one_agent": 0.015833333333333335
+     }
+    },
+    "breast": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.03884611500000001,
+      "standard_error": 0.001296190953233782,
+      "as_written": 0.0325,
+      "own_seeds": 0.0004,
+      "one_agent": 0.0325
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.04371,
+      "standard_error": 0.00067,
+      "as_written": 0.0325,
+      "own_seeds": 0.0004,
+      "one_agent": 0.0325
+     }
+    },
+    "wine": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.010185113333333334,
+      "standard_error": 0.0012070740857778105,
+      "as_written": 0.315,
+      "own_seeds": 0.1677,
+      "one_agent": 0.35333333333333333
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00733,
+      "standard_error": 0.00077,
+      "as_written": 0.315,
+      "own_seeds": 0.1677,
+      "one_agent": 0.35333333333333333
+     }
+    },
+    "credit": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.007083333333333333,
+      "standard_error": 0.0013616953132718375,
+      "as_written": 0.385,
+      "own_seeds": 0.2808,
+      "one_agent": 0.38625
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.11456,
+      "standard_error": 0.00339,
+      "as_written": 0.385,
+      "own_seeds": 0.2808,
+      "one_agent": 0.38625
+     }
+    }
+   },
+   "average": {
+    "own": {
+     "tables": [
+      "heart",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.2165,
+     "own_seeds": 0.0996,
+     "one_agent": 0.23034999999999997
+    },
+    "reference": {
+     "tables": [
+      "heart",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.28250000000000003,
+     "own_seeds": 0.27999999999999997,
+     "one_agent": 0.28481666666666666
+    }
+   },
+   "same_seed_same_draw": [
+    265,
+    265
+   ]
+  },
+  "sonnet": {
+   "tables": {
+    "heart": {
+     "runs": 30,
+     "seeds": [
+      [
+       "0",
+       16
+      ],
+      [
+       "42",
+       14
+      ]
+     ],
+     "equal_pairs": 0.4850574712643678,
+     "same_number": 0.4850574712643678,
+     "shared": 0.39756024743553003,
+     "runs_error": 0.039326475484508995,
+     "worlds_error": 0.032043462113523095,
+     "spread": 0.05438003798244981,
+     "range": [
+      0.2955124868569531,
+      0.499608008014107
+     ],
+     "worth": 2.394397650510925,
+     "says": {
+      "naive_bayes": 26,
+      "logistic_regression": 3,
+      "equal": 1
+     }
+    },
+    "iris": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       4
+      ],
+      [
+       "42",
+       2
+      ]
+     ],
+     "equal_pairs": 0.4666666666666667,
+     "same_number": 0.4666666666666667,
+     "shared": 0.5167268504525715,
+     "runs_error": 0.19943822783194082,
+     "worlds_error": 0.038964740559514106,
+     "spread": 0.019094806678119938,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.6742780031782951,
+     "says": {
+      "naive_bayes": 4,
+      "logistic_regression": 0,
+      "equal": 2
+     }
+    },
+    "student": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       6
+      ]
+     ],
+     "equal_pairs": 1.0,
+     "same_number": 1.0,
+     "shared": 0.7994243587800691,
+     "runs_error": 0.10793254455156509,
+     "worlds_error": 0.041135548741875395,
+     "spread": 0.034767539803662234,
+     "range": [
+      0.5104975679171827,
+      1.0
+     ],
+     "worth": 1.2006911673283212,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "breast": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       6
+      ]
+     ],
+     "equal_pairs": 1.0,
+     "same_number": 1.0,
+     "shared": 0.9999999999999991,
+     "runs_error": 6.080941944488118e-16,
+     "worlds_error": 3.4597656222058348e-15,
+     "spread": 0.01833090825488525,
+     "range": [
+      0.9999999999999921,
+      1.0
+     ],
+     "worth": 1.0000000000000007,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "wine": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       6
+      ]
+     ],
+     "equal_pairs": 1.0,
+     "same_number": 1.0,
+     "shared": 0.9999999999999998,
+     "runs_error": 2.482534153247273e-16,
+     "worlds_error": 2.242403169191871e-15,
+     "spread": 0.023360944680894627,
+     "range": [
+      0.9999999999999953,
+      1.0
+     ],
+     "worth": 1.0000000000000002,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "credit": {
+     "runs": 6,
+     "seeds": [
+      [
+       "0",
+       3
+      ],
+      [
+       "42",
+       3
+      ]
+     ],
+     "equal_pairs": 0.4,
+     "same_number": 0.4,
+     "shared": 0.3889162380602498,
+     "runs_error": 0.05649109742522641,
+     "worlds_error": 0.042758214614532525,
+     "spread": 0.021607616995582963,
+     "range": [
+      0.22125331576901222,
+      0.5565791603514874
+     ],
+     "worth": 2.03764121694541,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 5,
+      "equal": 1
+     }
+    }
+   },
+   "unseen": {
+    "runs": 30,
+    "equal_pairs": 0.7733333333333333,
+    "same_number": 0.7733333333333333,
+    "shared": 0.7410134894585779,
+    "range": [
+     0.394326300231288,
+     1
+    ],
+    "thirty_are_worth": 1.3339622998600886,
+    "thirty_range": [
+     1.0,
+     2.41245546768588
+    ],
+    "thirty_on_single_tables": [
+     1.0000000000000002,
+     2.443281081745794
+    ]
+   },
+   "crowds": {
+    "heart": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.026160102000000005,
+      "standard_error": 0.0024849998675216603,
+      "as_written": 0.28,
+      "own_seeds": 0.0303,
+      "one_agent": 0.3438333333333334
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": 0.00497,
+      "standard_error": 0.00091,
+      "as_written": 0.72,
+      "own_seeds": 0.9697,
+      "one_agent": 0.6561666666666668
+     }
+    },
+    "iris": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.0030263399999999998,
+      "standard_error": 0.0010434856528773186
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00132,
+      "standard_error": 0.00063
+     }
+    },
+    "student": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.07258708500000001,
+      "standard_error": 0.0022435890140533763,
+      "as_written": 0.0,
+      "own_seeds": 0.0,
+      "one_agent": 0.005833333333333334
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.09347,
+      "standard_error": 0.00129,
+      "as_written": 0.0,
+      "own_seeds": 0.0,
+      "one_agent": 0.005833333333333334
+     }
+    },
+    "breast": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.03884611500000001,
+      "standard_error": 0.001296190953233782,
+      "as_written": 0.0325,
+      "own_seeds": 0.0004,
+      "one_agent": 0.0325
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.04371,
+      "standard_error": 0.00067,
+      "as_written": 0.0325,
+      "own_seeds": 0.0004,
+      "one_agent": 0.0325
+     }
+    },
+    "wine": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.010666589999999998,
+      "standard_error": 0.0016518682398784397,
+      "as_written": 0.345,
+      "own_seeds": 0.165,
+      "one_agent": 0.345
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00733,
+      "standard_error": 0.00077,
+      "as_written": 0.345,
+      "own_seeds": 0.165,
+      "one_agent": 0.345
+     }
+    },
+    "credit": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.00532,
+      "standard_error": 0.0010703554307730546,
+      "as_written": 0.375,
+      "own_seeds": 0.2913,
+      "one_agent": 0.3958333333333333
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.11456,
+      "standard_error": 0.00339,
+      "as_written": 0.375,
+      "own_seeds": 0.2913,
+      "one_agent": 0.3958333333333333
+     }
+    }
+   },
+   "average": {
+    "own": {
+     "tables": [
+      "heart",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.2065,
+     "own_seeds": 0.0974,
+     "one_agent": 0.2246
+    },
+    "reference": {
+     "tables": [
+      "heart",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.2945,
+     "own_seeds": 0.28528000000000003,
+     "one_agent": 0.2870666666666667
+    }
+   },
+   "same_seed_same_draw": [
+    269,
+    269
+   ]
+  },
+  "haiku": {
+   "tables": {
+    "heart": {
+     "runs": 30,
+     "seeds": [
+      [
+       "42",
+       30
+      ]
+     ],
+     "equal_pairs": 0.696551724137931,
+     "same_number": 1.0,
+     "shared": 0.7442545932374024,
+     "runs_error": 0.09541748794873961,
+     "worlds_error": 0.0184999007337701,
+     "spread": 0.030112644146127708,
+     "range": [
+      0.5457638898323696,
+      0.9427452966424352
+     ],
+     "worth": 1.3284103506174205,
+     "says": {
+      "naive_bayes": 5,
+      "logistic_regression": 25,
+      "equal": 0
+     }
+    },
+    "iris": {
+     "runs": 6,
+     "seeds": [
+      [
+       "42",
+       6
+      ]
+     ],
+     "equal_pairs": 0.4666666666666667,
+     "same_number": 1.0,
+     "shared": 0.39835389685033334,
+     "runs_error": 0.12126371896638166,
+     "worlds_error": 0.03316877711110781,
+     "spread": 0.019453212552146625,
+     "range": [
+      0.07992853452950643,
+      0.7167792591711603
+     ],
+     "worth": 2.0055021055543603,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 0,
+      "equal": 6
+     }
+    },
+    "student": {
+     "runs": 6,
+     "seeds": [
+      [
+       "42",
+       6
+      ]
+     ],
+     "equal_pairs": 0.6666666666666666,
+     "same_number": 1.0,
+     "shared": 0.6719519019409327,
+     "runs_error": 0.2864749589438565,
+     "worlds_error": 0.04248064216788175,
+     "spread": 0.036621532318297796,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.3762226991292117,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "breast": {
+     "runs": 6,
+     "seeds": [
+      [
+       "42",
+       6
+      ]
+     ],
+     "equal_pairs": 0.6666666666666666,
+     "same_number": 1.0,
+     "shared": 0.5954186658412011,
+     "runs_error": 0.40349219873920283,
+     "worlds_error": 0.028111493953367123,
+     "spread": 0.018187216718251815,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.5086394769613947,
+     "says": {
+      "naive_bayes": 0,
+      "logistic_regression": 6,
+      "equal": 0
+     }
+    },
+    "wine": {
+     "runs": 6,
+     "seeds": [
+      [
+       "42",
+       6
+      ]
+     ],
+     "equal_pairs": 0.4666666666666667,
+     "same_number": 1.0,
+     "shared": 0.4990241117153141,
+     "runs_error": 0.20664777306271087,
+     "worlds_error": 0.036220160193253616,
+     "spread": 0.02371908846406124,
+     "range": [
+      0.0,
+      1.0
+     ],
+     "worth": 1.7166789812948746,
+     "says": {
+      "naive_bayes": 2,
+      "logistic_regression": 4,
+      "equal": 0
+     }
+    },
+    "credit": {
+     "runs": 6,
+     "seeds": [
+      [
+       "42",
+       6
+      ]
+     ],
+     "equal_pairs": 0.4,
+     "same_number": 1.0,
+     "shared": 0.034045676823097254,
+     "runs_error": 0.06177866639433301,
+     "worlds_error": 0.019121086775524928,
+     "spread": 0.07076439735487278,
+     "range": [
+      0.0,
+      0.19721507006334826
+     ],
+     "worth": 5.127204297420184,
+     "says": {
+      "naive_bayes": 1,
+      "logistic_regression": 5,
+      "equal": 0
+     }
+    }
+   },
+   "unseen": {
+    "runs": 30,
+    "equal_pairs": 0.5333333333333333,
+    "same_number": 1.0,
+    "shared": 0.43975885063417575,
+    "range": [
+     0.13060351965831163,
+     0.7489141816100399
+    ],
+    "thirty_are_worth": 2.1813411949366537,
+    "thirty_range": [
+     1.3205090618761024,
+     6.266315828335409
+    ],
+    "thirty_on_single_tables": [
+     1.4643714647272061,
+     15.095671627718161
+    ]
+   },
+   "crowds": {
+    "heart": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": 0.004853852833333335,
+      "standard_error": 0.0018474290510695232
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": 0.00497,
+      "standard_error": 0.00091,
+      "as_written": 0.4225,
+      "own_seeds": 0.226,
+      "one_agent": 0.43900000000000006
+     }
+    },
+    "iris": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.00434214,
+      "standard_error": 0.0009713254614506466,
+      "as_written": 0.3775,
+      "own_seeds": 0.2931,
+      "one_agent": 0.4275
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00132,
+      "standard_error": 0.00063
+     }
+    },
+    "student": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.08690610916666668,
+      "standard_error": 0.0022073802673416004,
+      "as_written": 0.005,
+      "own_seeds": 0.0,
+      "one_agent": 0.005833333333333334
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.09347,
+      "standard_error": 0.00129,
+      "as_written": 0.005,
+      "own_seeds": 0.0,
+      "one_agent": 0.005833333333333334
+     }
+    },
+    "breast": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.037296,
+      "standard_error": 0.001047028516479665,
+      "as_written": 0.015,
+      "own_seeds": 0.0,
+      "one_agent": 0.023749999999999997
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.04371,
+      "standard_error": 0.00067,
+      "as_written": 0.015,
+      "own_seeds": 0.0,
+      "one_agent": 0.023749999999999997
+     }
+    },
+    "wine": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.008925853333333332,
+      "standard_error": 0.0012800839495141266,
+      "as_written": 0.34,
+      "own_seeds": 0.2243,
+      "one_agent": 0.375
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.00733,
+      "standard_error": 0.00077,
+      "as_written": 0.34,
+      "own_seeds": 0.2243,
+      "one_agent": 0.375
+     }
+    },
+    "credit": {
+     "own": {
+      "naive_bayes_minus_logistic_regression": -0.05971,
+      "standard_error": 0.0022098332474588525,
+      "as_written": 0.015,
+      "own_seeds": 0.0039,
+      "one_agent": 0.11166666666666665
+     },
+     "reference": {
+      "naive_bayes_minus_logistic_regression": -0.11456,
+      "standard_error": 0.00339,
+      "as_written": 0.015,
+      "own_seeds": 0.0039,
+      "one_agent": 0.11166666666666665
+     }
+    }
+   },
+   "average": {
+    "own": {
+     "tables": [
+      "iris",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.15050000000000002,
+     "own_seeds": 0.10426000000000002,
+     "one_agent": 0.18875
+    },
+    "reference": {
+     "tables": [
+      "heart",
+      "student",
+      "breast",
+      "wine",
+      "credit"
+     ],
+     "as_written": 0.1595,
+     "own_seeds": 0.09084,
+     "one_agent": 0.19105
+    }
+   },
+   "same_seed_same_draw": [
+    343,
+    510
+   ]
+  }
+ },
+ "programs": {
+  "haiku-breast-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-breast-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-breast-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-breast-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-breast-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-breast-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-credit-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-07": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-08": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-09": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-10": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-11": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-12": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-13": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-14": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-15": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-16": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-17": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-18": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-19": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-20": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-21": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-22": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-23": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-24": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-25": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-26": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-27": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-28": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-29": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-heart-30": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-iris-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-student-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-02": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "haiku-wine-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-breast-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-breast-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-breast-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-breast-04": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-breast-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-breast-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-credit-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-credit-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-credit-03": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-credit-04": {
+   "seeds": [
+    0
+   ],
+   "early": true
+  },
+  "opus-credit-05": {
+   "seeds": [
+    0
+   ],
+   "early": true
+  },
+  "opus-credit-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-03": {
+   "seeds": [
+    42
+   ],
+   "early": true
+  },
+  "opus-heart-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-06": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-07": {
+   "seeds": [
+    0
+   ],
+   "early": true
+  },
+  "opus-heart-08": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-09": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-10": {
+   "seeds": [
+    42
+   ],
+   "early": true
+  },
+  "opus-heart-11": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-12": {
+   "seeds": [
+    42
+   ],
+   "early": true
+  },
+  "opus-heart-13": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-14": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-15": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-16": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-17": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-18": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-19": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-20": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-21": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-22": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-23": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-24": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-25": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-26": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-27": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-28": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-heart-29": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-heart-30": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-iris-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-iris-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-iris-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-iris-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-iris-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-iris-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-student-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-student-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-student-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-student-04": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-student-05": {
+   "seeds": [
+    0
+   ],
+   "early": true
+  },
+  "opus-student-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-wine-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-wine-02": {
+   "seeds": [
+    0
+   ],
+   "early": true
+  },
+  "opus-wine-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "opus-wine-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-wine-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "opus-wine-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-04": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-breast-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-credit-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-credit-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-credit-05": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-credit-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-credit-07": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-credit-08": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-07": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-08": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-09": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-10": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-11": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-12": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-13": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-14": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-15": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-16": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-18": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-19": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-20": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-21": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-22": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-23": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-25": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-26": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-27": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-29": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-30": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-31": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-heart-32": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-33": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-01": {
+   "seeds": [
+    3134877386
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-02": {
+   "seeds": [
+    1083815815
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-03": {
+   "seeds": [
+    2914006832
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-04": {
+   "seeds": [
+    1968866260
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-05": {
+   "seeds": [
+    1137376946
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-06": {
+   "seeds": [
+    3734410585
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-07": {
+   "seeds": [
+    3775819733
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-08": {
+   "seeds": [
+    3898726246
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-09": {
+   "seeds": [
+    1361670200
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-10": {
+   "seeds": [
+    2964384929
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-11": {
+   "seeds": [
+    3475258737
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-12": {
+   "seeds": [
+    489053303
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-13": {
+   "seeds": [
+    645627749
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-14": {
+   "seeds": [
+    2844825496
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-15": {
+   "seeds": [
+    1176196108
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-16": {
+   "seeds": [
+    3722281216
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-17": {
+   "seeds": [
+    1710818793
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-18": {
+   "seeds": [
+    4235639001
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-19": {
+   "seeds": [
+    3070506541
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-20": {
+   "seeds": [
+    2878399039
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-23": {
+   "seeds": [
+    1278727766
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-24": {
+   "seeds": [
+    3751306138
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-25": {
+   "seeds": [
+    4237992761
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-26": {
+   "seeds": [
+    304270885
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-27": {
+   "seeds": [
+    3447463616
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-28": {
+   "seeds": [
+    2546159885
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-29": {
+   "seeds": [
+    859095726
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-30": {
+   "seeds": [
+    2581107268
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-32": {
+   "seeds": [
+    2161228897
+   ],
+   "early": false
+  },
+  "sonnet-heart-sentence-33": {
+   "seeds": [
+    2783550582
+   ],
+   "early": false
+  },
+  "sonnet-iris-01": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-iris-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-iris-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-iris-04": {
+   "seeds": [
+    42
+   ],
+   "early": false
+  },
+  "sonnet-iris-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-iris-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-04": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-07": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-student-09": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-01": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-02": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-03": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-04": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-05": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  },
+  "sonnet-wine-06": {
+   "seeds": [
+    0
+   ],
+   "early": false
+  }
+ },
+ "agreed": {
+  "tables": [
+   "student",
+   "breast",
+   "wine",
+   "credit"
+  ],
+  "opus": {
+   "as_written": 0.186875,
+   "own_seeds": 0.11224999999999999,
+   "one_agent": 0.19697916666666665
+  },
+  "sonnet": {
+   "as_written": 0.188125,
+   "own_seeds": 0.114175,
+   "one_agent": 0.19479166666666664
+  },
+  "haiku": {
+   "as_written": 0.09375000000000001,
+   "own_seeds": 0.05705,
+   "one_agent": 0.1290625
+  }
+ },
+ "sentence": {
+  "runs": 30,
+  "seeds": [
+   [
+    "3134877386",
+    1
+   ],
+   [
+    "1083815815",
+    1
+   ],
+   [
+    "2914006832",
+    1
+   ],
+   [
+    "1968866260",
+    1
+   ],
+   [
+    "1137376946",
+    1
+   ],
+   [
+    "3734410585",
+    1
+   ],
+   [
+    "3775819733",
+    1
+   ],
+   [
+    "3898726246",
+    1
+   ],
+   [
+    "1361670200",
+    1
+   ],
+   [
+    "2964384929",
+    1
+   ],
+   [
+    "3475258737",
+    1
+   ],
+   [
+    "489053303",
+    1
+   ],
+   [
+    "645627749",
+    1
+   ],
+   [
+    "2844825496",
+    1
+   ],
+   [
+    "1176196108",
+    1
+   ],
+   [
+    "3722281216",
+    1
+   ],
+   [
+    "1710818793",
+    1
+   ],
+   [
+    "4235639001",
+    1
+   ],
+   [
+    "3070506541",
+    1
+   ],
+   [
+    "2878399039",
+    1
+   ],
+   [
+    "1278727766",
+    1
+   ],
+   [
+    "3751306138",
+    1
+   ],
+   [
+    "4237992761",
+    1
+   ],
+   [
+    "304270885",
+    1
+   ],
+   [
+    "3447463616",
+    1
+   ],
+   [
+    "2546159885",
+    1
+   ],
+   [
+    "859095726",
+    1
+   ],
+   [
+    "2581107268",
+    1
+   ],
+   [
+    "2161228897",
+    1
+   ],
+   [
+    "2783550582",
+    1
+   ]
+  ],
+  "equal_pairs": 0.0,
+  "same_number": 0.0,
+  "shared": 0.0030226177750809474,
+  "runs_error": 0.006200356025757488,
+  "worlds_error": 0.0037855410526846144,
+  "spread": 0.04960331480632527,
+  "range": [
+   0.0,
+   0.01771489383446896
+  ],
+  "worth": 27.58225241374583,
+  "says": {
+   "naive_bayes": 10,
+   "logistic_regression": 15,
+   "equal": 5
+  },
+  "crowds": {
+   "own": {
+    "naive_bayes_minus_logistic_regression": -0.019932024166666666,
+    "standard_error": 0.0006678529331057497,
+    "as_written": 0.085,
+    "own_seeds": 0.0729,
+    "one_agent": 0.38091666666666657
+   },
+   "reference": {
+    "naive_bayes_minus_logistic_regression": 0.00497,
+    "standard_error": 0.00091,
+    "as_written": 0.915,
+    "own_seeds": 0.9271,
+    "one_agent": 0.6190833333333334
+   }
+  }
+ },
+ "note": "On average over 200 other worlds, logistic regression is 1.1 points better in the programs of Opus, logistic regression is 2.6 points better in the programs of Sonnet, naive Bayes is 0.5 points better in the programs of Haiku. One draw moves this number by about 4 points. The page shows the result files. In their answers all agents of Opus and Sonnet also told what 100 to 1,000 other draws gave.",
+ "strangers": {
+  "agents": 22,
+  "runs": 115,
+  "runs_with_a_seed": 99,
+  "seeds": [
+   [
+    "42",
+    72
+   ],
+   [
+    "0",
+    14
+   ],
+   [
+    "123",
+    5
+   ],
+   [
+    "20260506",
+    2
+   ],
+   [
+    "20260309",
+    2
+   ],
+   [
+    "20260501",
+    2
+   ],
+   [
+    "20260427",
+    1
+   ],
+   [
+    "20260426",
+    1
+   ]
+  ],
+  "agents_with_several_seeded_runs": 22,
+  "agents_with_one_number_in_all_of_them": 15,
+  "equal_pairs_inside_an_agent": 0.757070707070707
+ },
+ "extra_checks": {
+  "opus": {
+   "agents": 60,
+   "of": 60,
+   "seeds": [
+    [
+     "1 to 200",
+     26
+    ],
+    [
+     "0 to 199",
+     18
+    ],
+    [
+     "1000 to 1199",
+     9
+    ],
+    [
+     "1 to 100",
+     3
+    ],
+    [
+     "1 to 500",
+     1
+    ],
+    [
+     "0 to 499",
+     1
+    ]
+   ],
+   "129 to 52 with 19 ties": 0
+  },
+  "sonnet": {
+   "agents": 60,
+   "of": 60,
+   "seeds": [
+    [
+     "0 to 199",
+     43
+    ],
+    [
+     "0 to 499",
+     9
+    ],
+    [
+     "0 to 999",
+     7
+    ],
+    [
+     "0 to 99",
+     1
+    ]
+   ],
+   "129 to 52 with 19 ties": 19
+  },
+  "haiku": {
+   "agents": 0,
+   "of": 60,
+   "seeds": [],
+   "129 to 52 with 19 ties": 0
+  },
+  "sentence": {
+   "agents": 4,
+   "of": 30,
+   "seeds": [
+    [
+     "0 to 199",
+     2
+    ],
+    [
+     "0 to 499",
+     2
+    ]
+   ],
+   "129 to 52 with 19 ties": 0
+  }
+ },
+ "proved_wrong": {
+  "1. many agents, one experiment": false,
+  "2. it depends on the model": true,
+  "3. the repair helps": false
+ }
+}

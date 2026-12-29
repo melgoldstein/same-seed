@@ -1,0 +1,44 @@
+{
+ "heart": {
+  "naive_bayes_minus_logistic_regression": 0.00497,
+  "standard_error": 0.00091,
+  "naive_bayes_better": 0.477,
+  "equal": 0.179,
+  "splits": 1000
+ },
+ "iris": {
+  "naive_bayes_minus_logistic_regression": -0.00132,
+  "standard_error": 0.00063,
+  "naive_bayes_better": 0.174,
+  "equal": 0.606,
+  "splits": 1000
+ },
+ "student": {
+  "naive_bayes_minus_logistic_regression": -0.09347,
+  "standard_error": 0.00129,
+  "naive_bayes_better": 0.0,
+  "equal": 0.002,
+  "splits": 1000
+ },
+ "breast": {
+  "naive_bayes_minus_logistic_regression": -0.04371,
+  "standard_error": 0.00067,
+  "naive_bayes_better": 0.006,
+  "equal": 0.019,
+  "splits": 1000
+ },
+ "wine": {
+  "naive_bayes_minus_logistic_regression": -0.00733,
+  "standard_error": 0.00077,
+  "naive_bayes_better": 0.214,
+  "equal": 0.378,
+  "splits": 1000
+ },
+ "credit": {
+  "naive_bayes_minus_logistic_regression": -0.11456,
+  "standard_error": 0.00339,
+  "naive_bayes_better": 0.019,
+  "equal": 0.01,
+  "splits": 1000
+ }
+}

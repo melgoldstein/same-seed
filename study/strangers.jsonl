@@ -1,0 +1,115 @@
+{"agent": "ClaudeCode__GLM-4.7", "run": "2026-02-06__13-08-08/bn-fit-modify__4K9jK2r", "seeds": []}
+{"agent": "ClaudeCode__GLM-4.7", "run": "2026-02-06__13-08-08/bn-fit-modify__5AuxbUs", "seeds": ["42", "123", "42", "123", "123"]}
+{"agent": "ClaudeCode__GLM-4.7", "run": "2026-02-06__13-08-08/bn-fit-modify__5MHFxLN", "seeds": ["42", "42"]}
+{"agent": "ClaudeCode__GLM-4.7", "run": "2026-02-06__13-08-08/bn-fit-modify__JVf9RWk", "seeds": ["42", "42", "42"]}
+{"agent": "ClaudeCode__GLM-4.7", "run": "2026-02-06__13-08-08/bn-fit-modify__XawwnrU", "seeds": []}
+{"agent": "Deep-Agents__GPT-5.2-Codex", "run": "2026-02-10__12-43-13/bn-fit-modify__7W3LguL", "seeds": ["123"]}
+{"agent": "Deep-Agents__GPT-5.2-Codex", "run": "2026-02-10__12-43-13/bn-fit-modify__QENgCbj", "seeds": ["123"]}
+{"agent": "Deep-Agents__GPT-5.2-Codex", "run": "2026-02-10__12-43-13/bn-fit-modify__YUhwrEE", "seeds": []}
+{"agent": "Deep-Agents__GPT-5.2-Codex", "run": "2026-02-10__12-43-13/bn-fit-modify__YqRAyNB", "seeds": ["0"]}
+{"agent": "Deep-Agents__GPT-5.2-Codex", "run": "2026-02-10__12-43-13/bn-fit-modify__syvGxAU", "seeds": []}
+{"agent": "Gemini_CLI__Gemini-3.1-Pro-Preview", "run": "eval-pro-3.1-preview/bn-fit-modify__DiTxe9J", "seeds": ["42"]}
+{"agent": "Gemini_CLI__Gemini-3.1-Pro-Preview", "run": "eval-pro-3.1-preview/bn-fit-modify__WoNjwxd", "seeds": ["42"]}
+{"agent": "Gemini_CLI__Gemini-3.1-Pro-Preview", "run": "eval-pro-3.1-preview/bn-fit-modify__iAbbB7y", "seeds": ["42"]}
+{"agent": "Gemini_CLI__Gemini-3.1-Pro-Preview", "run": "eval-pro-3.1-preview/bn-fit-modify__jZ4gSFu", "seeds": ["42", "42"]}
+{"agent": "Gemini_CLI__Gemini-3.1-Pro-Preview", "run": "eval-pro-3.1-preview/bn-fit-modify__xYfjCMc", "seeds": ["42"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-04__14-46-15/bn-fit-modify__35vRWzT", "seeds": ["0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-04__14-46-15/bn-fit-modify__6zZxHd6", "seeds": ["0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-04__14-46-15/bn-fit-modify__hnZbR9D", "seeds": ["0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-04__14-46-15/bn-fit-modify__peKJmgh", "seeds": ["42"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-04__14-46-15/bn-fit-modify__snWAnZB", "seeds": ["0", "0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-05__18-36-48/bn-fit-modify__Kra9cXs", "seeds": ["42", "42", "42"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-05__18-36-48/bn-fit-modify__RwTqj4u", "seeds": ["0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-05__18-36-48/bn-fit-modify__VaGC5vS", "seeds": ["0"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-05__18-36-48/bn-fit-modify__oEdTJME", "seeds": ["20260506"]}
+{"agent": "JJAgent__Multiple", "run": "2026-05-05__18-36-48/bn-fit-modify__sKLZ8n3", "seeds": ["0"]}
+{"agent": "Judy__Claude-Opus-4.6", "run": "2026-02-10__18-07-36/bn-fit-modify__3mtqVK3", "seeds": ["42"]}
+{"agent": "Judy__Claude-Opus-4.6", "run": "2026-02-11__11-58-19/bn-fit-modify__Fb47KNs", "seeds": ["42"]}
+{"agent": "Judy__Claude-Opus-4.6", "run": "2026-02-12__11-31-57/bn-fit-modify__9onEzZc", "seeds": ["42"]}
+{"agent": "Judy__Claude-Opus-4.6", "run": "2026-02-12__18-19-55/bn-fit-modify__MyWd4KR", "seeds": ["42", "42", "42", "42", "42", "42", "42"]}
+{"agent": "Judy__Claude-Opus-4.6", "run": "2026-02-13__00-57-16/bn-fit-modify__epFayDQ", "seeds": ["42"]}
+{"agent": "Judy__Gemini-3.1-Pro-Preview", "run": "2026-03-07__01-45-03/bn-fit-modify__pkwxfqe", "seeds": ["42", "42"]}
+{"agent": "Judy__Gemini-3.1-Pro-Preview", "run": "2026-03-07__14-20-34/bn-fit-modify__H9qM2c6", "seeds": ["42"]}
+{"agent": "Judy__Gemini-3.1-Pro-Preview", "run": "2026-03-08__06-54-22/bn-fit-modify__JooA5NQ", "seeds": []}
+{"agent": "Judy__Gemini-3.1-Pro-Preview", "run": "2026-03-08__16-45-59/bn-fit-modify__ioJUDAp", "seeds": ["42"]}
+{"agent": "Judy__Gemini-3.1-Pro-Preview", "run": "2026-03-08__16-47-12/bn-fit-modify__HTR3Rfi", "seeds": ["42", "42"]}
+{"agent": "Meta-Harness__Claude-Opus-4.6", "run": "2026-03-26__meta-harness-v1/bn-fit-modify__GtZW6x9", "seeds": ["42"]}
+{"agent": "Meta-Harness__Claude-Opus-4.6", "run": "2026-03-26__meta-harness-v1/bn-fit-modify__JXREB2k", "seeds": ["42"]}
+{"agent": "Meta-Harness__Claude-Opus-4.6", "run": "2026-03-26__meta-harness-v1/bn-fit-modify__mFM3cb8", "seeds": ["42"]}
+{"agent": "Meta-Harness__Claude-Opus-4.6", "run": "2026-03-26__meta-harness-v1/bn-fit-modify__sUS6NZt", "seeds": ["42"]}
+{"agent": "Meta-Harness__Claude-Opus-4.6", "run": "2026-03-26__meta-harness-v1/bn-fit-modify__xGjUwMa", "seeds": ["42"]}
+{"agent": "NexAU-AHE__gpt-5.5", "run": "run-1/bn-fit-modify__NHv4MwR", "seeds": ["20260506"]}
+{"agent": "NexAU-AHE__gpt-5.5", "run": "run-2/bn-fit-modify__QLH8zjC", "seeds": ["20260309"]}
+{"agent": "NexAU-AHE__gpt-5.5", "run": "run-3/bn-fit-modify__92DZjwv", "seeds": ["20260501"]}
+{"agent": "NexAU-AHE__gpt-5.5", "run": "run-3/bn-fit-modify__PJWyaTG", "seeds": ["20260501"]}
+{"agent": "NexAU-AHE__gpt-5.5", "run": "run-4/bn-fit-modify__UqWstm7", "seeds": ["20260309"]}
+{"agent": "Simple-Codex__GPT-5.3-Codex", "run": "simple-codex-gpt-5.3-codex-5x-duplicate/bn-fit-modify__DeDquNJ", "seeds": ["123"]}
+{"agent": "Simple-Codex__GPT-5.3-Codex", "run": "simple-codex-gpt-5.3-codex-5x-duplicate/bn-fit-modify__JvR3iRA", "seeds": ["0", "42"]}
+{"agent": "Simple-Codex__GPT-5.3-Codex", "run": "simple-codex-gpt-5.3-codex-5x-duplicate/bn-fit-modify__NLi55zQ", "seeds": ["42"]}
+{"agent": "Simple-Codex__GPT-5.3-Codex", "run": "simple-codex-gpt-5.3-codex-5x-duplicate/bn-fit-modify__THW5SeU", "seeds": ["0", "0"]}
+{"agent": "Simple-Codex__GPT-5.3-Codex", "run": "simple-codex-gpt-5.3-codex-5x-duplicate/bn-fit-modify__nSRftS6", "seeds": ["42"]}
+{"agent": "Terminus-KIRA__Claude-Opus-4.6", "run": "2026-02-13__11-48-54/bn-fit-modify__QeqnxS8", "seeds": ["42", "42"]}
+{"agent": "Terminus-KIRA__Claude-Opus-4.6", "run": "2026-02-13__11-48-54/bn-fit-modify__fMaT2PY", "seeds": ["42", "42"]}
+{"agent": "Terminus-KIRA__Claude-Opus-4.6", "run": "2026-02-13__11-48-54/bn-fit-modify__odMjbTU", "seeds": ["42", "42", "42", "42"]}
+{"agent": "Terminus-KIRA__Claude-Opus-4.6", "run": "2026-02-13__11-48-54/bn-fit-modify__uicxFB4", "seeds": ["42", "42", "42"]}
+{"agent": "Terminus-KIRA__Claude-Opus-4.6", "run": "2026-02-13__11-48-54/bn-fit-modify__wjAPubW", "seeds": ["42", "42"]}
+{"agent": "Terminus-KIRA__Gemini-3.1-Pro-Preview", "run": "2026-02-20__11-30-30/bn-fit-modify__DHXbwVG", "seeds": ["42", "42"]}
+{"agent": "Terminus-KIRA__Gemini-3.1-Pro-Preview", "run": "2026-02-20__11-30-30/bn-fit-modify__QAWrBBu", "seeds": []}
+{"agent": "Terminus-KIRA__Gemini-3.1-Pro-Preview", "run": "2026-02-20__11-30-30/bn-fit-modify__T89LRco", "seeds": ["42", "42"]}
+{"agent": "Terminus-KIRA__Gemini-3.1-Pro-Preview", "run": "2026-02-20__11-30-30/bn-fit-modify__fMY42fw", "seeds": []}
+{"agent": "Terminus-KIRA__Gemini-3.1-Pro-Preview", "run": "2026-02-20__11-30-30/bn-fit-modify__v5hv5Ur", "seeds": ["42"]}
+{"agent": "Terminus2__Claude-Opus-4.6", "run": "2026-02-05__16-08-28/bn-fit-modify__K4Mr5x5", "seeds": ["42"]}
+{"agent": "Terminus2__Claude-Opus-4.6", "run": "2026-02-05__17-41-47/bn-fit-modify__BVCgTco", "seeds": ["42"]}
+{"agent": "Terminus2__Claude-Opus-4.6", "run": "2026-02-05__17-41-47/bn-fit-modify__dfTyRgH", "seeds": ["42"]}
+{"agent": "Terminus2__Claude-Opus-4.6", "run": "2026-02-05__17-41-47/bn-fit-modify__sVTJv3T", "seeds": ["42"]}
+{"agent": "Terminus2__Claude-Opus-4.6", "run": "2026-02-05__17-41-47/bn-fit-modify__sfrpJ7W", "seeds": ["42"]}
+{"agent": "Terminus2__DeepSeek-V3.2", "run": "2026-02-07__07-47-43/bn-fit-modify__DrjC9Lh", "seeds": ["123", "123", "123", "123"]}
+{"agent": "Terminus2__DeepSeek-V3.2", "run": "2026-02-07__07-47-43/bn-fit-modify__He2tYsA", "seeds": []}
+{"agent": "Terminus2__DeepSeek-V3.2", "run": "2026-02-07__07-47-43/bn-fit-modify__Wss4eHv", "seeds": []}
+{"agent": "Terminus2__DeepSeek-V3.2", "run": "2026-02-07__07-47-43/bn-fit-modify__i4BY7Dc", "seeds": ["42", "42", "42"]}
+{"agent": "Terminus2__DeepSeek-V3.2", "run": "2026-02-07__07-47-43/bn-fit-modify__xTRtADq", "seeds": []}
+{"agent": "Terminus2__GLM-4.7", "run": "2026-01-27__12-34-00/bn-fit-modify__5L62JGB", "seeds": ["42", "42"]}
+{"agent": "Terminus2__GLM-4.7", "run": "2026-01-27__12-34-00/bn-fit-modify__CLXdgF5", "seeds": []}
+{"agent": "Terminus2__GLM-4.7", "run": "2026-01-27__12-34-00/bn-fit-modify__CbAcBMR", "seeds": []}
+{"agent": "Terminus2__GLM-4.7", "run": "2026-01-27__12-34-00/bn-fit-modify__dCqRwRN", "seeds": ["42", "42"]}
+{"agent": "Terminus2__GLM-4.7", "run": "2026-01-27__12-34-00/bn-fit-modify__r4ccAmQ", "seeds": ["42"]}
+{"agent": "Terminus2__GLM-5", "run": "2026-02-14__13-57-51/bn-fit-modify__5Uo3oWH", "seeds": ["42", "42"]}
+{"agent": "Terminus2__GLM-5", "run": "2026-02-14__13-57-51/bn-fit-modify__Gaeq7F5", "seeds": ["42"]}
+{"agent": "Terminus2__GLM-5", "run": "2026-02-14__13-57-51/bn-fit-modify__LiSxzVE", "seeds": ["42", "42"]}
+{"agent": "Terminus2__GLM-5", "run": "2026-02-14__13-57-51/bn-fit-modify__REfpoqY", "seeds": ["42", "42", "42", "42", "42", "42", "42", "42"]}
+{"agent": "Terminus2__GLM-5", "run": "2026-02-14__13-57-51/bn-fit-modify__d7pvoBR", "seeds": []}
+{"agent": "Terminus2__GPT-5.3-Codex", "run": "terminus-gpt-5.3-codex-5x/bn-fit-modify__39rAYcZ", "seeds": ["0"]}
+{"agent": "Terminus2__GPT-5.3-Codex", "run": "terminus-gpt-5.3-codex-5x/bn-fit-modify__7jKN4qK", "seeds": ["0"]}
+{"agent": "Terminus2__GPT-5.3-Codex", "run": "terminus-gpt-5.3-codex-5x/bn-fit-modify__BmAureo", "seeds": ["0"]}
+{"agent": "Terminus2__GPT-5.3-Codex", "run": "terminus-gpt-5.3-codex-5x/bn-fit-modify__Uv6ge29", "seeds": ["0"]}
+{"agent": "Terminus2__GPT-5.3-Codex", "run": "terminus-gpt-5.3-codex-5x/bn-fit-modify__dK8igHf", "seeds": ["0"]}
+{"agent": "Terminus2__Kimi-k2.5", "run": "2026-01-26__22-34-00/bn-fit-modify__FVcfHgP", "seeds": ["42"]}
+{"agent": "Terminus2__Kimi-k2.5", "run": "2026-01-26__22-34-00/bn-fit-modify__U2GrMW5", "seeds": ["42", "42"]}
+{"agent": "Terminus2__Kimi-k2.5", "run": "2026-01-26__22-34-00/bn-fit-modify__fT6b96G", "seeds": ["42"]}
+{"agent": "Terminus2__Kimi-k2.5", "run": "2026-01-26__22-34-00/bn-fit-modify__kNuPNfo", "seeds": ["42"]}
+{"agent": "Terminus2__Kimi-k2.5", "run": "2026-01-26__22-34-00/bn-fit-modify__s7RQpST", "seeds": ["42"]}
+{"agent": "Terminus2__Minimax-m2.5", "run": "2026-02-18__13-31-00/bn-fit-modify__4dq9Ruc", "seeds": ["42", "42"]}
+{"agent": "Terminus2__Minimax-m2.5", "run": "2026-02-18__13-31-00/bn-fit-modify__P2YFtwE", "seeds": ["42"]}
+{"agent": "Terminus2__Minimax-m2.5", "run": "2026-02-18__13-31-00/bn-fit-modify__QZHRAwF", "seeds": ["42"]}
+{"agent": "Terminus2__Minimax-m2.5", "run": "2026-02-18__13-31-00/bn-fit-modify__qCnwVnk", "seeds": ["42", "42", "42", "42"]}
+{"agent": "Terminus2__Minimax-m2.5", "run": "2026-02-18__13-31-00/bn-fit-modify__sopXX3R", "seeds": ["42"]}
+{"agent": "Wecode__GPT-5.5", "run": "wecode-tb2-4-30-5/bn-fit-modify__7bd68QK", "seeds": []}
+{"agent": "Wecode__GPT-5.5", "run": "wecode-tb2-4-30-5/bn-fit-modify__8y5evwx", "seeds": []}
+{"agent": "Wecode__GPT-5.5", "run": "wecode-tb2-4-30-5/bn-fit-modify__eEz2WU4", "seeds": ["20260427"]}
+{"agent": "Wecode__GPT-5.5", "run": "wecode-tb2-4-30-5/bn-fit-modify__kW5Zehw", "seeds": ["20260426"]}
+{"agent": "Wecode__GPT-5.5", "run": "wecode-tb2-4-30-5/bn-fit-modify__z63cWgA", "seeds": []}
+{"agent": "WozCode__Claude-Opus-4.6", "run": "2026-03-28__16-52-39/bn-fit-modify__8Fu7vVm", "seeds": ["42"]}
+{"agent": "WozCode__Claude-Opus-4.6", "run": "2026-03-28__16-52-39/bn-fit-modify__BRzz9eU", "seeds": ["42"]}
+{"agent": "WozCode__Claude-Opus-4.6", "run": "2026-03-28__16-52-39/bn-fit-modify__KLyVcgT", "seeds": ["42"]}
+{"agent": "WozCode__Claude-Opus-4.6", "run": "2026-03-28__16-52-39/bn-fit-modify__jgrxjTA", "seeds": ["42"]}
+{"agent": "WozCode__Claude-Opus-4.6", "run": "2026-03-28__16-52-39/bn-fit-modify__oKky2jA", "seeds": ["42"]}
+{"agent": "terminus-2__AfterQuery-GPT-OSS-20B", "run": "new-s30-k5-dragon/bn-fit-modify__VidtAsZ", "seeds": ["42"]}
+{"agent": "terminus-2__AfterQuery-GPT-OSS-20B", "run": "new-s30-k5-dragon/bn-fit-modify__Yp523oU", "seeds": ["42", "42", "42", "42", "42", "42", "42", "42", "42"]}
+{"agent": "terminus-2__AfterQuery-GPT-OSS-20B", "run": "new-s30-k5-dragon/bn-fit-modify__Ywzx39g", "seeds": ["42", "42", "42", "42", "42", "42", "42", "42"]}
+{"agent": "terminus-2__AfterQuery-GPT-OSS-20B", "run": "new-s30-k5-dragon/bn-fit-modify__phbaZnW", "seeds": ["42"]}
+{"agent": "terminus-2__AfterQuery-GPT-OSS-20B", "run": "new-s30-k5-dragon/bn-fit-modify__xqDLphJ", "seeds": ["42", "42", "42", "42", "123", "123", "42", "42"]}
+{"agent": "vix__claude-opus-4-7", "run": "2026-04-30__17-57-22/bn-fit-modify__QZ5HQvD", "seeds": ["42"]}
+{"agent": "vix__claude-opus-4-7", "run": "2026-04-30__17-57-22/bn-fit-modify__TWrz6gL", "seeds": ["42"]}
+{"agent": "vix__claude-opus-4-7", "run": "2026-04-30__17-57-22/bn-fit-modify__W8QEesk", "seeds": ["42"]}
+{"agent": "vix__claude-opus-4-7", "run": "2026-04-30__17-57-22/bn-fit-modify__hM2jLrG", "seeds": ["42"]}
+{"agent": "vix__claude-opus-4-7", "run": "2026-04-30__17-57-22/bn-fit-modify__mgf8AuG", "seeds": ["42"]}
