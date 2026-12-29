@@ -1,0 +1,39 @@
+[project]
+name = "same-seed"
+version = "0.1.0"
+description = "How many repetitions are your AI agents' experiments worth?"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["numpy>=2.0", "scipy>=1.14", "pandas>=2.2", "scikit-learn>=1.6"]
+
+[project.scripts]
+same-seed = "same_seed.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel.force-include]  # what the demo needs
+"study/runs.jsonl" = "same_seed/study/runs.jsonl"
+"study/numbers.json" = "same_seed/study/numbers.json"
+"study/programs" = "same_seed/study/programs"
+"study/data/heart.csv" = "same_seed/study/data/heart.csv"
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["study/programs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "PLW"]
+
+[tool.ruff.lint.per-file-ignores]
+"study/*.py" = ["E402"]  # they put src on the path first, so that they also run without an installation
+"tests/conftest.py" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
