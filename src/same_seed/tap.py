@@ -128,6 +128,8 @@ class Tap:
         """Python calls this before a script opens or removes a file and before it starts another program."""
         if self.system is None:
             return
+        if event == "os.fork" and (caller := sys._getframe(1)).f_code.co_name == "_spawnvef":
+            event, seen = "os.spawn", (0, caller.f_locals["file"], caller.f_locals["args"])  # os.spawnl on Linux
         if event in STARTS and WITH_SEEDS.search(str(seen[: 3 if event == "os.spawn" else 2])):
             self.careful.add("starts other programs, and the seeds in them stay as they are")
         writes = event == "open" and isinstance(seen[2], int) and seen[2] & WRITES
