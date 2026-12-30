@@ -196,7 +196,7 @@ of the 22 entries all runs that show a seed end with the same number.
 - The same seed is sometimes right, for example to compare two models on the same split. Then do not count the runs as
   repetitions.
 - We know of no published result that was wrong for this reason.
-- Windows only so far. The tests are ready for Linux, but Linux: not tested yet.
+- Tested on Windows 11, and on Windows and Linux by the test run on GitHub. macOS: not tested.
 
 ## Do it again
 
